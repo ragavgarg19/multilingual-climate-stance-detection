@@ -1,0 +1,6 @@
+gradio
+joblib
+numpy
+scikit-learn
+sentence-transformers
+torch

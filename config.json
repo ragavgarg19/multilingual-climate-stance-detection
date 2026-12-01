@@ -1,0 +1,11 @@
+{
+  "task": "multilingual_climate_stance_detection",
+  "languages": ["hi", "bn"],
+  "labels": ["Favour", "Against", "None"],
+  "embedding_model": "paraphrase-multilingual-MiniLM-L12-v2",
+  "normalize_embeddings": true,
+  "imbalance_handling": "SMOTE (training set only)",
+  "saved_model_path": "stance_model.joblib",
+  "evaluation_rows": 1000,
+  "output_file_pattern": "output_{group_id}.csv"
+}
